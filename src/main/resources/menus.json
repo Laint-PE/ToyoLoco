@@ -1,0 +1,364 @@
+[
+  {
+    "date": "2026-12-22",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Seco a la norteña con frejol",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la chiclayana con yuca",
+        "price": "13.00"
+      },
+      {
+        "name": "Pescado frito con frejol",
+        "price": "13.00"
+      },
+      {
+        "name": "Tallarines verdes con pollo a la parrilla",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Chuleta con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Pollo a la plancha con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Churrasco con papas fritas",
+        "price": "17.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-21",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Arroz con pollo",
+        "price": "13.00"
+      },
+      {
+        "name": "Estofado de res con lentejita",
+        "price": "13.00"
+      },
+      {
+        "name": "Chicharrón de pota con yuca dorada",
+        "price": "13.00"
+      },
+      {
+        "name": "Filete de pescado con lentejita",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con lentejita",
+        "price": "13.00"
+      },
+      {
+        "name": "Chuleta con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Pollo a la plancha con papa sancochada",
+        "price": "15.00"
+      },
+      {
+        "name": "Churrasco con papas fritas",
+        "price": "17.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-20",
+    "starter": "Sopa de pollo   /   Tequeños con queso   /   Ceviche mixto",
+    "items": [
+      {
+        "name": "Filete de bonito con frejol",
+        "price": "13.00"
+      },
+      {
+        "name": "Seco de res a la norteña con frejoles",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con frejol o papa sancochada",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Chuleta con frejol o papa sancochada",
+        "price": "15.00"
+      },
+      {
+        "name": "Churrasco con papas fritas",
+        "price": "17.00"
+      },
+      {
+        "name": "Saltado de pollo",
+        "price": "19.00"
+      },
+      {
+        "name": "Lomo saltado",
+        "price": "20.00"
+      },
+      {
+        "name": "Bistec a lo pobre",
+        "price": "25.00"
+      }
+    ],
+    "promo": "Dúo marino",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-19",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Arroz con pollo y huancaína",
+        "price": "13.00"
+      },
+      {
+        "name": "Seco de res con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la parrilla con tallarines verdes",
+        "price": "13.00"
+      },
+      {
+        "name": "Pescado frito con frejol",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papas sancochadas",
+        "price": "15.00"
+      },
+      {
+        "name": "Chuleta con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Churrasco con papas fritas",
+        "price": "16.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-17",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Pollo a la olla con arroz a la jardinera",
+        "price": "13.00"
+      },
+      {
+        "name": "Seco de res con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Pescado frito con frijoles",
+        "price": "13.00"
+      },
+      {
+        "name": "Macarrones en salsa de carne",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Chuletas con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Chicharrón de pota con yuca",
+        "price": "15.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papa sancochada",
+        "price": "15.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-16",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Pollo a la norteña con yuca",
+        "price": "13.00"
+      },
+      {
+        "name": "Asado de res con arvejas verdes",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con papas sancochadas",
+        "price": "13.00"
+      },
+      {
+        "name": "Pescado frito con arvejas verdes",
+        "price": "13.00"
+      },
+      {
+        "name": "Chuletas con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Chicharrón de pota con yuca",
+        "price": "15.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papa sancochada",
+        "price": "15.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-15",
+    "starter": "Ceviche o sopa",
+    "items": [
+      {
+        "name": "Arroz con pollo y huancaína",
+        "price": "13.00"
+      },
+      {
+        "name": "Seco de res con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con frijol",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la parrilla con tallarines verdes",
+        "price": "13.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papas fritas",
+        "price": "15.00"
+      },
+      {
+        "name": "Churrasco con papas fritas",
+        "price": "15.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-14",
+    "starter": "Sopa     /     Ceviche mixto",
+    "items": [
+      {
+        "name": "Carapulcra con sopa seca",
+        "price": "13.00"
+      },
+      {
+        "name": "Estofado de res con lentejita",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con lentejita",
+        "price": "13.00"
+      },
+      {
+        "name": "Chicharrón de pota con yuca dorada",
+        "price": "15.00"
+      },
+      {
+        "name": "Pollo a la parrilla con papa sancochada",
+        "price": "15.00"
+      },
+      {
+        "name": "Chuleta con papas fritas",
+        "price": "15.00"
+      }
+    ],
+    "promo": "",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  },
+  {
+    "date": "2026-12-13",
+    "starter": "Caldo de pollo   /   Tequeños con queso   /   Ceviche mixto",
+    "items": [
+      {
+        "name": "Pollo a la chiclayana con yucas",
+        "price": "13.00"
+      },
+      {
+        "name": "Seco de res a la norteña con frejoles",
+        "price": "13.00"
+      },
+      {
+        "name": "Milanesa con frejol o papa sancochada",
+        "price": "13.00"
+      },
+      {
+        "name": "Pechuga a la parrilla con papa sancochada",
+        "price": "15.00"
+      },
+      {
+        "name": "Chuleta con frejol o papa sancochada",
+        "price": "15.00"
+      },
+      {
+        "name": "Saltado de pollo",
+        "price": "19.00"
+      },
+      {
+        "name": "Lomo saltado",
+        "price": "20.00"
+      },
+      {
+        "name": "Bistec a lo pobre",
+        "price": "25.00"
+      }
+    ],
+    "promo": "Dúo marino",
+    "detail": "Chicharrón de pota + ceviche mixto",
+    "offer": "20.00",
+    "pay": true
+  }
+]

@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+*.db
+*.env
+*.pdf
+*.png
+*.jar
+*.exe
+*.zip
